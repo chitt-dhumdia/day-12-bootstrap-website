@@ -1,0 +1,51 @@
+.hero-section {
+  height: 90vh;
+  background: url("https://themewagon.github.io/feane/images/hero-bg.jpg") no-repeat center center/cover;
+  position: relative;
+}
+
+/* Dark overlay */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Text Styling */
+.hero-title {
+  font-size: 3rem;
+  font-weight: 600;
+  font-family: cursive;
+}
+
+.hero-text {
+  margin: 20px 0;
+  color: #ddd;
+}
+
+/* Custom dots */
+.custom-dots {
+  position: static;
+  margin-top: 20px;
+  justify-content: flex-start;
+}
+
+.custom-dots button {
+  width: 10px;
+  height: 10px;
+  border-radius: 20%;
+  background-color: #fff;
+}
+
+.custom-dots .active {
+  background-color: #ffc107;
+}
